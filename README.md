@@ -8,18 +8,11 @@ This folder is a ready-built static site. There's no server side, so any
 static host can serve it as it is (GitHub Pages, Netlify, Cloudflare Pages,
 or any web server). After the first visit it also opens offline.
 
-## Try it locally
-
-It has to be served over http; opening `index.html` directly won't work.
-
-```
-python -m http.server 8000
-```
-
-Run that inside this folder, then open http://localhost:8000.
-
 ## Hosting
 
-The site expects to be served from the root of its address (for example
-`https://gardenly.example.com/`). Serving it from a sub-path such as
-`https://<user>.github.io/<repo>/` needs a build made for that path.
+This build is made for GitHub Pages at
+https://jinxweaver.github.io/gardenly_site/ (Settings → Pages → deploy from
+branch `main`, folder `/ (root)`). It expects to be served from the
+`/gardenly_site/` path; another address needs a build made for that path.
+
+`.nojekyll` tells GitHub Pages to serve the files as they are.
