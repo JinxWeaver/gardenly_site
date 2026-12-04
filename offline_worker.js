@@ -7,7 +7,7 @@
 // new version, so browsers fetch it in the background next time they're
 // online, and the app updates on the following launch.
 
-const VERSION = 'b6b1542382109bd4';
+const VERSION = '941b7cd9dcfb6f5c';
 const CACHE = `gardenly-${VERSION}`;
 
 // Built with `flutter run` (or without the build script) the stamp is still
