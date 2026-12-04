@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><linearGradient id="lilyPetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6E0CC"/></linearGradient><radialGradient id="lilyThroat" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D9E3A8"/><stop offset="1" stop-color="#F4F1E4"/></radialGradient></defs>
+<g transform="translate(60 68) scale(0.8)">
+<path d="M 0 0 Q -24 -42 0 -64 Q 24 -42 0 0 Z" fill="#DAD3BD"/>
+<path d="M 0 0 Q -56 -22 -70 4 Q -32 18 0 0 Z" fill="#E1DCC9"/>
+<path d="M 0 0 Q 56 -22 70 4 Q 32 18 0 0 Z" fill="#E1DCC9"/>
+<circle r="13" fill="url(#lilyThroat)"/>
+<path d="M 0 0 Q -42 -46 -20 -62 Q 2 -34 0 0 Z" fill="url(#lilyPetal)"/>
+<path d="M 0 0 Q 42 -46 20 -62 Q -2 -34 0 0 Z" fill="url(#lilyPetal)"/>
+<path d="M 0 0 Q -22 32 0 46 Q 22 32 0 0 Z" fill="url(#lilyPetal)"/>
+<g stroke="#DCCFA6" stroke-width="1.2" stroke-linecap="round" fill="none">
+<path d="M -1 -3 Q -10 -30 -19 -56"/><path d="M 1 -3 Q 10 -30 19 -56"/><path d="M 0 4 L 0 40"/>
+<path d="M -4 2 Q -36 4 -62 4"/><path d="M 4 2 Q 36 4 62 4"/></g>
+<g stroke="#B8A468" stroke-width="1.8" fill="none" stroke-linecap="round">
+<path d="M 0 0 Q -10 -20 -13 -36"/><path d="M 0 0 Q 0 -22 0 -40"/><path d="M 0 0 Q 10 -20 13 -36"/>
+<path d="M 0 0 Q -18 -12 -24 -26"/><path d="M 0 0 Q 18 -12 24 -26"/></g>
+<g fill="#8C5227">
+<ellipse cx="-13" cy="-37" rx="2.4" ry="4.4" transform="rotate(-20 -13 -37)"/>
+<ellipse cx="0" cy="-41" rx="2.4" ry="4.4"/>
+<ellipse cx="13" cy="-37" rx="2.4" ry="4.4" transform="rotate(20 13 -37)"/>
+<ellipse cx="-24" cy="-27" rx="2.2" ry="4" transform="rotate(-40 -24 -27)"/>
+<ellipse cx="24" cy="-27" rx="2.2" ry="4" transform="rotate(40 24 -27)"/></g>
+<path d="M 0 0 Q 5 -22 3 -44" stroke="#C9D18A" stroke-width="2" fill="none"/>
+<circle cx="3" cy="-45" r="2.6" fill="#A8B860"/>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E9A70"/><stop offset="1" stop-color="#55704A"/></linearGradient><radialGradient id="poppyBack" cx="0.5" cy="0.8" r="0.8"><stop offset="0" stop-color="#B8321F"/><stop offset="1" stop-color="#E25A38"/></radialGradient><radialGradient id="poppyFront" cx="0.5" cy="0.2" r="0.85"><stop offset="0" stop-color="#C43A24"/><stop offset="1" stop-color="#F27A50"/></radialGradient></defs>
+<g transform="translate(60 60) scale(0.95)">
+<ellipse cx="-20" cy="-14" rx="27" ry="25" fill="url(#poppyBack)"/>
+<ellipse cx="20" cy="-14" rx="27" ry="25" fill="url(#poppyBack)"/>
+<ellipse cx="-19" cy="12" rx="25" ry="23" fill="url(#poppyFront)"/>
+<ellipse cx="19" cy="12" rx="25" ry="23" fill="url(#poppyFront)"/>
+<path d="M -30 6 Q -22 0 -16 4 M 30 6 Q 22 0 16 4 M -6 24 Q 0 30 6 24" stroke="#C43A24" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<g fill="#2B1A18"><ellipse cx="-9" cy="-8" rx="6" ry="5"/><ellipse cx="9" cy="-8" rx="6" ry="5"/><ellipse cx="-9" cy="8" rx="6" ry="5"/><ellipse cx="9" cy="8" rx="6" ry="5"/></g>
+<circle cx="0" cy="-14" r="1.8" fill="#2B2420"/>
+<circle cx="9.9" cy="-9.9" r="1.8" fill="#2B2420"/>
+<circle cx="14" cy="0" r="1.8" fill="#2B2420"/>
+<circle cx="9.9" cy="9.9" r="1.8" fill="#2B2420"/>
+<circle cx="0" cy="14" r="1.8" fill="#2B2420"/>
+<circle cx="-9.9" cy="9.9" r="1.8" fill="#2B2420"/>
+<circle cx="-14" cy="0" r="1.8" fill="#2B2420"/>
+<circle cx="-9.9" cy="-9.9" r="1.8" fill="#2B2420"/>
+<circle r="8" fill="#6E7D52"/>
+<path d="M -6 0 L 6 0 M 0 -6 L 0 6 M -4 -4 L 4 4 M -4 4 L 4 -4" stroke="#3A4230" stroke-width="1.2" stroke-linecap="round"/>
+</g>
+</svg>

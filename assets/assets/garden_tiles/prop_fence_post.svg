@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- White picket fence: the post in the middle of the square. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <polygon points="100,206.8 111.4,212.5 100,218.2 88.6,212.5" fill="#2C4621" fill-opacity="0.22"/>
+  <polygon points="93.6,210 100,213.2 100,160.2 93.6,157" fill="#F4EFE4"/>
+  <polygon points="106.4,210 100,213.2 100,160.2 106.4,157" fill="#D6CEBC"/>
+  <polygon points="100,153.8 106.4,157 100,160.2 93.6,157" fill="#FFFDF6"/>
+  <polygon points="92,157 100,161 100,158 92,154" fill="#F4EFE4"/>
+  <polygon points="108,157 100,161 100,158 108,154" fill="#D6CEBC"/>
+  <polygon points="100,150 108,154 100,158 92,154" fill="#FFFDF6"/>
+  <polygon points="92,154 100,158 100,147" fill="#F4EFE4"/>
+  <polygon points="108,154 100,158 100,147" fill="#D6CEBC"/>
+</svg>

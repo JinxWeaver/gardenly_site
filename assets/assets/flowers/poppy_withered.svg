@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Withered: long overdue. -->
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A7954"/><stop offset="1" stop-color="#675A3E"/></linearGradient><radialGradient id="poppyBack" cx="0.5" cy="0.8" r="0.8"><stop offset="0" stop-color="#80593A"/><stop offset="1" stop-color="#A27248"/></radialGradient><radialGradient id="poppyFront" cx="0.5" cy="0.2" r="0.85"><stop offset="0" stop-color="#885F3E"/><stop offset="1" stop-color="#B78050"/></radialGradient></defs>
+<path d="M 200 280 Q 201 224 200 168 C 200 148.9 223.86 140.21 236.14 154.85" stroke="#706243" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M 198 244 C 186 240 178 232 168 234 C 172 226 162 220 166 214 C 176 216 180 222 186 222 C 186 230 194 236 198 238 Z" fill="url(#leafGrad)"/>
+<path d="M 202 200 C 212 196 218 188 228 190 C 226 182 234 176 232 170 C 222 172 220 180 214 180 C 212 188 206 192 202 194 Z" fill="url(#leafGrad)"/>
+<g transform="translate(236.14 154.85) rotate(140) scale(0.78 0.43) translate(0 -22)">
+<ellipse cx="-20" cy="-14" rx="27" ry="25" fill="url(#poppyBack)"/>
+<ellipse cx="20" cy="-14" rx="27" ry="25" fill="url(#poppyBack)"/>
+<ellipse cx="-19" cy="12" rx="25" ry="23" fill="url(#poppyFront)"/>
+<ellipse cx="19" cy="12" rx="25" ry="23" fill="url(#poppyFront)"/>
+<path d="M -30 6 Q -22 0 -16 4 M 30 6 Q 22 0 16 4 M -6 24 Q 0 30 6 24" stroke="#885F3E" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<g fill="#32261D"><ellipse cx="-9" cy="-8" rx="6" ry="5"/><ellipse cx="9" cy="-8" rx="6" ry="5"/><ellipse cx="-9" cy="8" rx="6" ry="5"/><ellipse cx="9" cy="8" rx="6" ry="5"/></g>
+<circle cx="0" cy="-14" r="1.8" fill="#342A20"/>
+<circle cx="9.9" cy="-9.9" r="1.8" fill="#342A20"/>
+<circle cx="14" cy="0" r="1.8" fill="#342A20"/>
+<circle cx="9.9" cy="9.9" r="1.8" fill="#342A20"/>
+<circle cx="0" cy="14" r="1.8" fill="#342A20"/>
+<circle cx="-9.9" cy="9.9" r="1.8" fill="#342A20"/>
+<circle cx="-14" cy="0" r="1.8" fill="#342A20"/>
+<circle cx="-9.9" cy="-9.9" r="1.8" fill="#342A20"/>
+<circle r="8" fill="#706043"/>
+<path d="M -6 0 L 6 0 M 0 -6 L 0 6 M -4 -4 L 4 4 M -4 4 L 4 -4" stroke="#463C2B" stroke-width="1.2" stroke-linecap="round"/>
+</g>
+<ellipse cx="176" cy="280" rx="7" ry="2.6" fill="#A27248" transform="rotate(-12 176 280)"/><ellipse cx="226" cy="282" rx="6" ry="2.6" fill="#A27248" transform="rotate(18 226 282)"/><ellipse cx="238" cy="277" rx="5" ry="2.6" fill="#A27248" transform="rotate(-30 238 277)"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- One brown pellet of fertilizer, flung out of the sack when it's earned. -->
+<path d="M 5 13 C 4 8 9 4 14 5 C 19 6 21 11 19 15 C 17 19 11 21 8 19 C 6 18 5 16 5 13 Z" fill="#6B4A2B"/>
+<path d="M 19 15 C 17 19 11 21 8 19 C 13 19 17 16.5 18.4 11.5 C 19.4 12.4 19.6 13.8 19 15 Z" fill="#4A3624"/>
+<path d="M 8 10.5 C 9 7.8 12 6.6 14.2 7" stroke="#B08A62" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="12.5" cy="14" r="1.2" fill="#9BCB6B"/>
+</svg>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    The path the app is served from, starting and ending with "/". The build
+    fills it in from `--base-href` (tool/build_web.ps1 -BaseHref).
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Gardenly: keep in touch with the people you care about, each one a flower in your garden.">
+
+  <!-- Installable, like the phone app: home-screen icon, no browser bars. -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Gardenly">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#ECEAE6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181D" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Gardenly</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* Like the Android launch screen: the app's icon on its background until
+       the first frame is drawn. */
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #ECEAE6;
+    }
+    #splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ECEAE6;
+      transition: opacity .25s ease-out;
+      z-index: 1;
+    }
+    #splash img {
+      width: 128px;
+      height: 128px;
+      border-radius: 28px;
+      box-shadow: 0 6px 24px rgba(32, 33, 42, .18);
+    }
+    #splash.gone {
+      opacity: 0;
+      pointer-events: none;
+    }
+    @media (prefers-color-scheme: dark) {
+      html, body, #splash { background: #16181D; }
+    }
+  </style>
+</head>
+<body>
+  <div id="splash" aria-hidden="true">
+    <img src="icons/Icon-512.png" alt="">
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

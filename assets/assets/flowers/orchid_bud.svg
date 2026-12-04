@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Budding. -->
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><linearGradient id="orchidPetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3B6E0"/><stop offset="1" stop-color="#C25FAE"/></linearGradient><linearGradient id="budGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3B6E0"/><stop offset="1" stop-color="#C25FAE"/></linearGradient></defs>
+<g transform="translate(200 280) scale(0.86) translate(-200 -280)"><path d="M 200 278 Q 194 190 206 140 Q 216 104 238 86" stroke="#4B6E40" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M 200 276 C 172 274 150 262 142 248 C 166 244 190 254 200 268 Z" fill="url(#leafGrad)"/>
+<path d="M 200 276 C 228 272 250 258 256 244 C 232 242 210 254 200 268 Z" fill="url(#leafGrad)"/>
+<path d="M 198 272 Q 170 262 148 250 M 202 272 Q 230 262 250 248" stroke="#2F4A28" stroke-width="1.1" fill="none"/>
+<ellipse opacity="0" cx="240" cy="84" rx="6" ry="5" fill="#E7A2D3"/>
+<ellipse cx="230" cy="94" rx="7" ry="6" fill="#DA8AC4"/>
+</g>
+<g transform="translate(205.16 159.6)"><circle cx="0" cy="-8" r="15" fill="url(#budGrad)"/><path d="M -9 -18 Q 0 -24 9 -18" stroke="#C25FAE" stroke-width="1.2" fill="none" stroke-opacity=".6"/><path d="M 0 10 C -12 8 -18 -2 -14 -12 C -8 -6 -4 0 0 4 Z" fill="#4B6E40"/><path d="M 0 10 C 12 8 18 -2 14 -12 C 8 -6 4 0 0 4 Z" fill="#4B6E40"/></g>
+</svg>

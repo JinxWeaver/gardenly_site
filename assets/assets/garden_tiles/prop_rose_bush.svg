@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Rose bush in bloom. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <defs>
+    <radialGradient id="roseLeaf" cx=".38" cy=".3" r=".8">
+      <stop offset="0" stop-color="#7DAA62"/>
+      <stop offset=".6" stop-color="#4B7A3F"/>
+      <stop offset="1" stop-color="#365C2E"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="104" cy="210" rx="52" ry="17" fill="#2C4621" fill-opacity=".3"/>
+  <path d="M 54 198 C 40 170 54 136 82 132 C 92 112 124 112 132 132 C 160 136 168 172 150 198 C 130 214 72 214 54 198 Z" fill="url(#roseLeaf)"/>
+  <ellipse cx="86" cy="148" rx="18" ry="12" fill="#92BE78" fill-opacity=".4"/>
+  <path d="M 58 192 C 80 208 128 210 148 192 C 140 212 70 214 58 192 Z" fill="#22381F" fill-opacity=".35"/>
+  <circle cx="78" cy="150" r="9" fill="#E58AA6"/>
+  <circle cx="78" cy="148.65" r="5.6" fill="#D46A8C"/>
+  <path d="M 74.8 149.1 q 3.1 -4 5.4 0.5" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <circle cx="114" cy="132" r="8.5" fill="#E58AA6"/>
+  <circle cx="114" cy="130.725" r="5.3" fill="#D46A8C"/>
+  <path d="M 111 131.2 q 3 -3.8 5.1 0.4" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <circle cx="138" cy="166" r="8" fill="#E58AA6"/>
+  <circle cx="138" cy="164.8" r="5" fill="#D46A8C"/>
+  <path d="M 135.2 165.2 q 2.8 -3.6 4.8 0.4" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <circle cx="96" cy="178" r="8.5" fill="#E58AA6"/>
+  <circle cx="96" cy="176.725" r="5.3" fill="#D46A8C"/>
+  <path d="M 93 177.2 q 3 -3.8 5.1 0.4" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <circle cx="66" cy="182" r="7" fill="#E58AA6"/>
+  <circle cx="66" cy="180.95" r="4.3" fill="#D46A8C"/>
+  <path d="M 63.5 181.3 q 2.4 -3.1 4.2 0.4" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <circle cx="124" cy="196" r="6.5" fill="#E58AA6"/>
+  <circle cx="124" cy="195.025" r="4" fill="#D46A8C"/>
+  <path d="M 121.7 195.3 q 2.3 -2.9 3.9 0.3" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <circle cx="104" cy="150" r="6.5" fill="#E58AA6"/>
+  <circle cx="104" cy="149.025" r="4" fill="#D46A8C"/>
+  <path d="M 101.7 149.3 q 2.3 -2.9 3.9 0.3" stroke="#B04A70" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+</svg>

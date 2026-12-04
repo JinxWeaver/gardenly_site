@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Withered: long overdue. -->
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#766744"/><stop offset="1" stop-color="#554A31"/></linearGradient><linearGradient id="irisStandard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AD6C5F"/><stop offset="1" stop-color="#804F46"/></linearGradient><linearGradient id="irisFall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#804F46"/><stop offset="1" stop-color="#643D35"/></linearGradient></defs>
+<path d="M 200 280 Q 201 220 200 160 C 200 140.9 223.86 132.21 236.14 146.85" stroke="#635639" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+<path d="M 197 280 C 182 244 172 204 170 160 C 184 196 194 240 200 278 Z" fill="url(#leafGrad)"/>
+<path d="M 203 280 C 216 250 226 220 232 184 C 218 214 208 246 201 276 Z" fill="url(#leafGrad)"/>
+<path d="M 198 276 Q 182 226 172 166 M 202 276 Q 218 234 230 190" stroke="#483F29" stroke-width="1.1" fill="none"/>
+<g transform="translate(236.14 146.85) rotate(140) scale(0.78 0.7) translate(0 -12)">
+<path d="M 0 0 C -10 -14 -30 -30 -24 -50 C -12 -46 -4 -24 0 0 Z" fill="#945B50"/>
+<path d="M 0 0 C 10 -14 30 -30 24 -50 C 12 -46 4 -24 0 0 Z" fill="#945B50"/>
+<path d="M 0 0 C -18 -20 -14 -52 0 -60 C 14 -52 18 -20 0 0 Z" fill="url(#irisStandard)"/>
+<path d="M 0 -8 Q -4 -32 0 -54" stroke="#B87E73" stroke-width="1.2" fill="none"/>
+<path d="M 0 0 C -14 4 -40 10 -50 26 C -40 38 -16 24 0 6 Z" fill="url(#irisFall)"/>
+<path d="M 0 0 C 14 4 40 10 50 26 C 40 38 16 24 0 6 Z" fill="url(#irisFall)"/>
+<path d="M 0 -2 C -22 10 -24 42 0 52 C 24 42 22 10 0 -2 Z" fill="url(#irisStandard)"/>
+<path d="M 0 30 L -7 42 M 0 30 L 7 42 M 0 30 L 0 46" stroke="#D0AAA1" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<path d="M 0 6 L 0 28" stroke="#B28249" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M -32 22 L -18 14 M 32 22 L 18 14" stroke="#B28249" stroke-width="3" stroke-linecap="round"/>
+</g>
+<ellipse cx="176" cy="280" rx="7" ry="2.6" fill="#945B50" transform="rotate(-12 176 280)"/><ellipse cx="226" cy="282" rx="6" ry="2.6" fill="#945B50" transform="rotate(18 226 282)"/><ellipse cx="238" cy="277" rx="5" ry="2.6" fill="#945B50" transform="rotate(-30 238 277)"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Sprouting. -->
+<path d="M 200 280 Q 198 252 201 226" stroke="#4B6E40" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+<path d="M 201 230 C 189 230 173 222 170 208 C 186 205 197 214 201 226 Z" fill="#4B6E40"/>
+<path d="M 201 230 C 213 230 229 222 232 208 C 216 205 205 214 201 226 Z" fill="#5E8A50"/>
+<path d="M 186 220 Q 194 220 200 226 M 216 220 Q 208 220 202 226" stroke="#5E8A50" stroke-width=".9" fill="none"/>
+<path d="M 201 226 C 197 214 199 202 207 194 C 212 204 209 216 201 226 Z" fill="#4B6E40"/>
+<path d="M 201 226 Q 204 210 206 198" stroke="#5E8A50" stroke-width=".9" fill="none"/>
+</svg>

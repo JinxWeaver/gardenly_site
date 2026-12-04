@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- White picket fence: rails and pickets from the post out to the up-right neighbour (row - 1). Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <polygon points="148.8,184.4 154.5,187.2 107.7,210.7 102,207.8" fill="#2C4621" fill-opacity="0.18"/>
+  <polygon points="102.4,195 104,195.8 104,190.8 102.4,190" fill="#E2DACA"/>
+  <polygon points="151.4,172.1 104,195.8 104,190.8 151.4,167.1" fill="#C3B9A5"/>
+  <polygon points="149.8,166.3 151.4,167.1 104,190.8 102.4,190" fill="#F3EEE3"/>
+  <polygon points="102.4,174 104,174.8 104,169.8 102.4,169" fill="#E2DACA"/>
+  <polygon points="151.4,151.1 104,174.8 104,169.8 151.4,146.1" fill="#C3B9A5"/>
+  <polygon points="149.8,145.3 151.4,146.1 104,169.8 102.4,169" fill="#F3EEE3"/>
+  <polygon points="112.9,204.8 113.7,205.2 113.7,159.2 112.9,158.8" fill="#F4EFE4"/>
+  <polygon points="118.3,202.8 113.7,205.2 113.7,159.2 116,152 118.3,156.8" fill="#D6CEBC"/>
+  <polygon points="120.9,200.8 121.7,201.2 121.7,155.2 120.9,154.8" fill="#F4EFE4"/>
+  <polygon points="126.3,198.8 121.7,201.2 121.7,155.2 124,148 126.3,152.8" fill="#D6CEBC"/>
+  <polygon points="128.9,196.8 129.7,197.2 129.7,151.2 128.9,150.8" fill="#F4EFE4"/>
+  <polygon points="134.3,194.8 129.7,197.2 129.7,151.2 132,144 134.3,148.8" fill="#D6CEBC"/>
+  <polygon points="136.9,192.8 137.7,193.2 137.7,147.2 136.9,146.8" fill="#F4EFE4"/>
+  <polygon points="142.3,190.8 137.7,193.2 137.7,147.2 140,140 142.3,144.8" fill="#D6CEBC"/>
+  <polygon points="144.9,188.8 145.7,189.2 145.7,143.2 144.9,142.8" fill="#F4EFE4"/>
+  <polygon points="150.3,186.8 145.7,189.2 145.7,143.2 148,136 150.3,140.8" fill="#D6CEBC"/>
+</svg>

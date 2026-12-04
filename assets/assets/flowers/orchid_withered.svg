@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Withered: long overdue. -->
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#766744"/><stop offset="1" stop-color="#554A31"/></linearGradient><linearGradient id="orchidPetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99D87"/><stop offset="1" stop-color="#9D6952"/></linearGradient></defs>
+<path d="M 200 278 Q 194 190 206 140 Q 216 104 238 86" stroke="#635639" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<path d="M 200 276 C 172 274 150 262 142 248 C 166 244 190 254 200 268 Z" fill="url(#leafGrad)"/>
+<path d="M 200 276 C 228 272 250 258 256 244 C 232 242 210 254 200 268 Z" fill="url(#leafGrad)"/>
+<path d="M 198 272 Q 170 262 148 250 M 202 272 Q 230 262 250 248" stroke="#483F29" stroke-width="1.1" fill="none"/>
+<ellipse cx="240" cy="84" rx="6" ry="5" fill="#BF917B"/>
+<ellipse cx="230" cy="94" rx="7" ry="6" fill="#B4836B"/>
+<g transform="translate(176 158) scale(.7)"><ellipse cx="0" cy="-26" rx="11" ry="21" fill="url(#orchidPetal)"/>
+<ellipse cx="-18" cy="19" rx="10" ry="19" fill="url(#orchidPetal)" transform="rotate(40 -18 19)"/>
+<ellipse cx="18" cy="19" rx="10" ry="19" fill="url(#orchidPetal)" transform="rotate(-40 18 19)"/>
+<ellipse cx="-24" cy="-4" rx="22" ry="18" fill="#C5957E"/>
+<ellipse cx="24" cy="-4" rx="22" ry="18" fill="#C5957E"/>
+<path d="M -24 -14 Q -14 -6 -6 -4 M 24 -14 Q 14 -6 6 -4" stroke="#AE7A61" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<path d="M 0 2 C -13 6 -14 26 0 30 C 14 26 13 6 0 2 Z" fill="#6D4736"/>
+<path d="M -9 6 C -16 -2 -8 -8 -3 -2 M 9 6 C 16 -2 8 -8 3 -2" stroke="#6D4736" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="0" cy="0" r="5.5" fill="#B7884D"/>
+<circle cx="0" cy="12" r="2" fill="#B7884D"/></g>
+<g transform="translate(206 140) rotate(70) scale(0.78 0.78) translate(6 -24)">
+<ellipse cx="0" cy="-26" rx="11" ry="21" fill="url(#orchidPetal)"/>
+<ellipse cx="-18" cy="19" rx="10" ry="19" fill="url(#orchidPetal)" transform="rotate(40 -18 19)"/>
+<ellipse cx="18" cy="19" rx="10" ry="19" fill="url(#orchidPetal)" transform="rotate(-40 18 19)"/>
+<ellipse cx="-24" cy="-4" rx="22" ry="18" fill="#C5957E"/>
+<ellipse cx="24" cy="-4" rx="22" ry="18" fill="#C5957E"/>
+<path d="M -24 -14 Q -14 -6 -6 -4 M 24 -14 Q 14 -6 6 -4" stroke="#AE7A61" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<path d="M 0 2 C -13 6 -14 26 0 30 C 14 26 13 6 0 2 Z" fill="#6D4736"/>
+<path d="M -9 6 C -16 -2 -8 -8 -3 -2 M 9 6 C 16 -2 8 -8 3 -2" stroke="#6D4736" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="0" cy="0" r="5.5" fill="#B7884D"/>
+<circle cx="0" cy="12" r="2" fill="#B7884D"/>
+</g>
+<ellipse cx="176" cy="280" rx="7" ry="2.6" fill="#C5957E" transform="rotate(-12 176 280)"/><ellipse cx="226" cy="282" rx="6" ry="2.6" fill="#C5957E" transform="rotate(18 226 282)"/><ellipse cx="238" cy="277" rx="5" ry="2.6" fill="#C5957E" transform="rotate(-30 238 277)"/>
+</svg>

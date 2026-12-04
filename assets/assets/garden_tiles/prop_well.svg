@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Stone wishing well. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3CCBE"/>
+      <stop offset=".45" stop-color="#C2BAAA"/>
+      <stop offset="1" stop-color="#9C9384"/>
+    </linearGradient>
+    <linearGradient id="post" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9A7350"/>
+      <stop offset="1" stop-color="#6E4E33"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="104" cy="208" rx="56" ry="17" fill="#2C4621" fill-opacity=".3"/>
+  <rect x="52" y="76" width="8" height="96" fill="url(#post)"/>
+  <rect x="140" y="76" width="8" height="96" fill="url(#post)"/>
+  <path d="M 56 92 L 148 92" stroke="#6E4E33" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 148 92 l 8 0 l 0 10" stroke="#5A3E28" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 100 92 L 100 128" stroke="#B89C70" stroke-width="1.6"/>
+  <ellipse cx="100" cy="168" rx="46" ry="20" fill="#B5AD9D"/>
+  <ellipse cx="100" cy="168" rx="36" ry="14" fill="#3F5A62"/>
+  <ellipse cx="94" cy="165" rx="12" ry="3.5" fill="#7FA9B5" fill-opacity=".6"/>
+  <path d="M 92 128 L 108 128 L 106 144 L 94 144 Z" fill="#8C6A48"/>
+  <path d="M 93 133 L 107 133" stroke="#5A3E28" stroke-width="1.4"/>
+  <path d="M 54 168 L 54 198 A 46 20 0 0 0 146 198 L 146 168 A 46 20 0 0 1 54 168 Z" fill="url(#stone)"/>
+  <path d="M 54 168 A 46 20 0 0 0 146 168" stroke="#E2DCCF" stroke-width="3" fill="none"/>
+  <path d="M 54 183 A 46 20 0 0 0 146 183" stroke="#8F877A" stroke-width="1.3" fill="none"/>
+  <path d="M 72 184 l 0 14 M 100 188 l 0 15 M 128 185 l 0 13 M 86 172 l 0 13 M 116 172 l 0 13" stroke="#8F877A" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 34 92 L 100 46 L 104 54 L 42 98 Z" fill="#C2694A"/>
+  <path d="M 100 46 L 166 92 L 158 98 L 96 54 Z" fill="#9E4F35"/>
+  <path d="M 52 84 L 100 51 M 64 89 L 100 64 M 148 84 L 100 51 M 136 89 L 100 64" stroke="#7E3F2A" stroke-width="1.2" stroke-opacity=".6"/>
+  <path d="M 96 48 L 104 48 L 104 56 L 96 56 Z" fill="#7E3F2A"/>
+</svg>

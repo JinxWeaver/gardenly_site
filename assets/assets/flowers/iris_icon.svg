@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><linearGradient id="irisStandard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C7AD0"/><stop offset="1" stop-color="#5A4A9E"/></linearGradient><linearGradient id="irisFall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A4A9E"/><stop offset="1" stop-color="#3E3278"/></linearGradient></defs>
+<g transform="translate(60 58) scale(0.95)">
+<path d="M 0 0 C -10 -14 -30 -30 -24 -50 C -12 -46 -4 -24 0 0 Z" fill="#6E5BB8"/>
+<path d="M 0 0 C 10 -14 30 -30 24 -50 C 12 -46 4 -24 0 0 Z" fill="#6E5BB8"/>
+<path d="M 0 0 C -18 -20 -14 -52 0 -60 C 14 -52 18 -20 0 0 Z" fill="url(#irisStandard)"/>
+<path d="M 0 -8 Q -4 -32 0 -54" stroke="#A497DE" stroke-width="1.2" fill="none"/>
+<path d="M 0 0 C -14 4 -40 10 -50 26 C -40 38 -16 24 0 6 Z" fill="url(#irisFall)"/>
+<path d="M 0 0 C 14 4 40 10 50 26 C 40 38 16 24 0 6 Z" fill="url(#irisFall)"/>
+<path d="M 0 -2 C -22 10 -24 42 0 52 C 24 42 22 10 0 -2 Z" fill="url(#irisStandard)"/>
+<path d="M 0 30 L -7 42 M 0 30 L 7 42 M 0 30 L 0 46" stroke="#E7E1F6" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<path d="M 0 6 L 0 28" stroke="#F2C440" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M -32 22 L -18 14 M 32 22 L 18 14" stroke="#F2C440" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

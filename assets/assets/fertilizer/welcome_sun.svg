@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" width="240" height="140">
+  <!-- Welcome back: the sun coming up over the garden's hills, a sprout waiting on top. -->
+<g fill="#FFE58F">
+  <path d="M 120 96 L 112 22 L 128 22 Z"/>
+  <path d="M 120 96 L 62 40 L 74 30 Z"/>
+  <path d="M 120 96 L 178 40 L 166 30 Z"/>
+  <path d="M 120 96 L 34 80 L 38 66 Z"/>
+  <path d="M 120 96 L 206 80 L 202 66 Z"/>
+</g>
+<circle cx="120" cy="96" r="44" fill="#FFD45C"/>
+<circle cx="120" cy="96" r="34" fill="#FFE27A"/>
+<path d="M 94 78 C 100 66 112 60 124 60" stroke="#FFF6D6" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M 0 112 C 40 88 84 94 124 112 C 160 128 200 100 240 104 L 240 140 L 0 140 Z" fill="#7FB863"/>
+<path d="M 0 124 C 50 108 100 116 140 128 C 180 138 214 118 240 120 L 240 140 L 0 140 Z" fill="#5B9647"/>
+<path d="M 60 100 C 59 94 60 89 63 85" stroke="#4E8838" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M 62 89 C 55 89 52 84 53 79 C 59 79 63 83 62 89 Z" fill="#9BCB6B"/>
+<path d="M 63 87 C 67 82 72 81 75 84 C 72 89 67 90 63 87 Z" fill="#6FA64F"/>
+</svg>

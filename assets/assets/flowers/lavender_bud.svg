@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Budding. -->
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E9A70"/><stop offset="1" stop-color="#55704A"/></linearGradient><linearGradient id="budGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B3A6D6"/><stop offset="1" stop-color="#806EA8"/></linearGradient></defs>
+<g transform="translate(200 280) scale(0.86) translate(-200 -280)"><path d="M 200 280 Q 196 214 200 166" stroke="#5E7D52" stroke-width="3.5" stroke-linecap="round" fill="none"/><g fill="url(#leafGrad)">
+<path d="M 199 274 C 186 252 176 236 168 220 C 180 232 192 250 201 268 Z"/>
+<path d="M 201 274 C 214 252 224 236 232 222 C 220 234 208 250 199 268 Z"/>
+<path d="M 199 250 C 190 236 182 226 176 214 C 186 222 194 234 201 246 Z"/>
+<path d="M 201 246 C 210 234 218 224 226 214 C 216 222 206 232 199 242 Z"/></g></g>
+<g transform="translate(200 211.96)"><ellipse cx="3" cy="-40" rx="3.6" ry="4.8" fill="#B3A6D6"/><ellipse cx="-3" cy="-33" rx="3.6" ry="4.8" fill="#806EA8"/><ellipse cx="3" cy="-26" rx="3.6" ry="4.8" fill="#B3A6D6"/><ellipse cx="-3" cy="-19" rx="3.6" ry="4.8" fill="#806EA8"/><ellipse cx="3" cy="-12" rx="3.6" ry="4.8" fill="#B3A6D6"/><ellipse cx="-3" cy="-5" rx="3.6" ry="4.8" fill="#806EA8"/><ellipse cx="3" cy="2" rx="3.6" ry="4.8" fill="#B3A6D6"/><ellipse cx="-3" cy="9" rx="3.6" ry="4.8" fill="#806EA8"/><ellipse cx="3" cy="16" rx="3.6" ry="4.8" fill="#B3A6D6"/><ellipse cx="0" cy="-46" rx="2.6" ry="5" fill="#B3A6D6"/></g>
+</svg>

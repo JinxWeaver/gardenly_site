@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Cluster of toadstools. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <ellipse cx="100" cy="210" rx="34" ry="11" fill="#2C4621" fill-opacity=".28"/>
+  <path d="M 120 206 L 121 190 L 127 190 L 128 206 Z" fill="#F1E9D8"/>
+  <path d="M 112 192 Q 124 172 136 192 Z" fill="#D9A95B"/>
+  <path d="M 90 210 L 92 178 L 104 178 L 106 210 Q 98 213 90 210 Z" fill="#F4ECDC"/>
+  <path d="M 72 182 Q 98 138 124 182 Q 98 190 72 182 Z" fill="#D45346"/>
+  <ellipse cx="88" cy="168" rx="4" ry="3" fill="#FBF6EC"/>
+  <ellipse cx="104" cy="160" rx="3.4" ry="2.6" fill="#FBF6EC"/>
+  <ellipse cx="111" cy="174" rx="3" ry="2.2" fill="#FBF6EC"/>
+  <path d="M 70 212 L 71 200 L 76 200 L 77 212 Z" fill="#F4ECDC"/>
+  <path d="M 62 202 Q 73 186 85 202 Q 73 205 62 202 Z" fill="#E07A5F"/>
+  <ellipse cx="70" cy="196" rx="2" ry="1.5" fill="#FBF6EC"/>
+</svg>

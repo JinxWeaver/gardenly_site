@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><linearGradient id="orchidPetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3B6E0"/><stop offset="1" stop-color="#C25FAE"/></linearGradient></defs>
+<g transform="translate(60 60) scale(1.05)">
+<ellipse cx="0" cy="-26" rx="11" ry="21" fill="url(#orchidPetal)"/>
+<ellipse cx="-18" cy="19" rx="10" ry="19" fill="url(#orchidPetal)" transform="rotate(40 -18 19)"/>
+<ellipse cx="18" cy="19" rx="10" ry="19" fill="url(#orchidPetal)" transform="rotate(-40 18 19)"/>
+<ellipse cx="-24" cy="-4" rx="22" ry="18" fill="#F0A6DA"/>
+<ellipse cx="24" cy="-4" rx="22" ry="18" fill="#F0A6DA"/>
+<path d="M -24 -14 Q -14 -6 -6 -4 M 24 -14 Q 14 -6 6 -4" stroke="#D27CBC" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<path d="M 0 2 C -13 6 -14 26 0 30 C 14 26 13 6 0 2 Z" fill="#8E2A7A"/>
+<path d="M -9 6 C -16 -2 -8 -8 -3 -2 M 9 6 C 16 -2 8 -8 3 -2" stroke="#8E2A7A" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="0" cy="0" r="5.5" fill="#F5D24A"/>
+<circle cx="0" cy="12" r="2" fill="#F5D24A"/>
+</g>
+</svg>

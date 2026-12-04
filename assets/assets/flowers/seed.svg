@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Just planted: a seed putting out its first shoot. -->
+<ellipse cx="200" cy="281" rx="18" ry="4" fill="#4A3624" fill-opacity=".35"/>
+<path d="M 200 276 C 199 270 201 264 205 260" stroke="#7FB863" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<path d="M 205 261 C 200 257 201 252 206 251 C 208 254 208 258 205 261 Z" fill="#7FB863"/>
+<path d="M 205 261 C 210 259 213 255 211 252 C 207 252 205 256 205 261 Z" fill="#5B9647"/>
+<ellipse cx="198" cy="278" rx="8" ry="5" fill="#8C6A48" transform="rotate(-16 198 278)"/>
+<path d="M 191 280 Q 198 274 205 276" stroke="#5E452E" stroke-width="1.2" fill="none"/>
+<ellipse cx="196" cy="276" rx="3" ry="1.4" fill="#B08A62" transform="rotate(-16 196 276)"/>
+</svg>

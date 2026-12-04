@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Round flowering shrub (hydrangea, like the Today screen hedge). Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <defs>
+    <radialGradient id="leaf" cx=".38" cy=".3" r=".8">
+      <stop offset="0" stop-color="#86B866"/>
+      <stop offset=".6" stop-color="#5B8F45"/>
+      <stop offset="1" stop-color="#436B33"/>
+    </radialGradient>
+    <radialGradient id="bloom" cx=".4" cy=".35" r=".7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".7" stop-color="#F2F4EC"/>
+      <stop offset="1" stop-color="#DCE2CE"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="104" cy="210" rx="56" ry="20" fill="#2C4621" fill-opacity=".3"/>
+  <path d="M 50 196 C 34 166 46 132 78 124 C 92 104 128 106 138 126 C 166 132 172 172 152 198 C 132 214 70 214 50 196 Z" fill="url(#leaf)"/>
+  <ellipse cx="82" cy="150" rx="22" ry="17" fill="#8CBE6E" fill-opacity=".5"/>
+  <path d="M 56 190 C 80 206 128 208 150 192 C 140 210 70 214 56 190 Z" fill="#2C4621" fill-opacity=".35"/>
+  <circle cx="74" cy="146" r="11" fill="url(#bloom)"/>
+  <circle cx="118" cy="132" r="10" fill="url(#bloom)"/>
+  <circle cx="136" cy="168" r="9" fill="url(#bloom)"/>
+  <circle cx="96" cy="176" r="8" fill="url(#bloom)"/>
+</svg>

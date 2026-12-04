@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="115 45 170 250" width="170" height="250">
+  <!-- Wilting: overdue for a check-in. -->
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#687852"/><stop offset="1" stop-color="#444F36"/></linearGradient><linearGradient id="irisStandard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8677BB"/><stop offset="1" stop-color="#5B5187"/></linearGradient><linearGradient id="irisFall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B5187"/><stop offset="1" stop-color="#403866"/></linearGradient></defs>
+<path d="M 200 280 Q 201 220 200 160 C 200 146.33 207.54 133.78 219.61 127.36" stroke="#536042" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+<path d="M 197 280 C 182 244 172 204 170 160 C 184 196 194 240 200 278 Z" fill="url(#leafGrad)"/>
+<path d="M 203 280 C 216 250 226 220 232 184 C 218 214 208 246 201 276 Z" fill="url(#leafGrad)"/>
+<path d="M 198 276 Q 182 226 172 166 M 202 276 Q 218 234 230 190" stroke="#36402A" stroke-width="1.1" fill="none"/>
+<g transform="translate(219.61 127.36) rotate(62) scale(0.94 0.85) translate(0 -12)">
+<path d="M 0 0 C -10 -14 -30 -30 -24 -50 C -12 -46 -4 -24 0 0 Z" fill="#6B5DA3"/>
+<path d="M 0 0 C 10 -14 30 -30 24 -50 C 12 -46 4 -24 0 0 Z" fill="#6B5DA3"/>
+<path d="M 0 0 C -18 -20 -14 -52 0 -60 C 14 -52 18 -20 0 0 Z" fill="url(#irisStandard)"/>
+<path d="M 0 -8 Q -4 -32 0 -54" stroke="#9B90CB" stroke-width="1.2" fill="none"/>
+<path d="M 0 0 C -14 4 -40 10 -50 26 C -40 38 -16 24 0 6 Z" fill="url(#irisFall)"/>
+<path d="M 0 0 C 14 4 40 10 50 26 C 40 38 16 24 0 6 Z" fill="url(#irisFall)"/>
+<path d="M 0 -2 C -22 10 -24 42 0 52 C 24 42 22 10 0 -2 Z" fill="url(#irisStandard)"/>
+<path d="M 0 30 L -7 42 M 0 30 L 7 42 M 0 30 L 0 46" stroke="#D5CDE9" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<path d="M 0 6 L 0 28" stroke="#D3B049" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M -32 22 L -18 14 M 32 22 L 18 14" stroke="#D3B049" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

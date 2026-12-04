@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <!-- A sack of fertilizer: burlap tied with twine, a sprout on its label and a few pellets spilt at its foot. -->
+<ellipse cx="100" cy="207" rx="72" ry="9" fill="#4A3624" fill-opacity=".3"/>
+<path d="M 62 78 C 40 96 30 132 34 166 C 37 192 60 204 100 204 C 140 204 163 192 166 166 C 170 132 160 96 138 78 Z" fill="#C99B5F"/>
+<path d="M 138 78 C 160 96 170 132 166 166 C 163 192 140 204 100 204 C 128 198 146 184 149 160 C 152 128 143 100 125 80 Z" fill="#A87A44"/>
+<path d="M 56 104 C 47 124 45 148 50 170" stroke="#E2BE85" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+<path d="M 44 118 C 39 140 39 162 47 184" stroke="#8C6236" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6" fill="none"/>
+<path d="M 157 118 C 162 140 162 162 154 184" stroke="#7A5530" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6" fill="none"/>
+<g stroke="#9C7140" stroke-width="1.6" stroke-linecap="round" opacity=".45">
+  <path d="M 64 96 L 72 95"/>
+  <path d="M 78 104 L 86 103"/>
+  <path d="M 120 98 L 128 99"/>
+  <path d="M 58 186 L 66 188"/>
+  <path d="M 132 188 L 140 186"/>
+  <path d="M 140 112 L 146 116"/>
+</g>
+<path d="M 70 62 C 76 70 76 77 62 80 L 138 80 C 124 77 124 70 130 62 Z" fill="#B88A50"/>
+<path d="M 66 64 C 59 50 63 36 76 30 C 80 39 86 34 92 25 C 98 33 104 28 111 23 C 115 33 121 29 128 30 C 139 38 141 52 134 64 Z" fill="#D6AB6E"/>
+<path d="M 128 30 C 139 38 141 52 134 64 L 118 64 C 126 54 128 42 128 30 Z" fill="#C4975A"/>
+<path d="M 79 41 C 90 34 110 32 123 38 C 115 45 92 47 79 41 Z" fill="#5E452E"/>
+<circle cx="92" cy="39" r="3.4" fill="#6B4A2B"/>
+<circle cx="101" cy="37" r="3" fill="#7FB863"/>
+<circle cx="110" cy="39" r="3.2" fill="#8C6A48"/>
+<path d="M 63 66 C 86 75 114 75 137 66" stroke="#6B4A2B" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M 100 72 C 88 82 77 80 81 72 C 85 65 96 67 100 72 Z" fill="none" stroke="#6B4A2B" stroke-width="4" stroke-linejoin="round"/>
+<path d="M 100 72 C 112 82 123 80 119 72 C 115 65 104 67 100 72 Z" fill="none" stroke="#6B4A2B" stroke-width="4" stroke-linejoin="round"/>
+<path d="M 99 73 C 96 80 93 86 90 93" stroke="#6B4A2B" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+<path d="M 101 73 C 104 80 108 85 112 91" stroke="#6B4A2B" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+<circle cx="100" cy="72" r="5" fill="#5A3D22"/>
+<ellipse cx="100" cy="146" rx="41" ry="35" fill="#F4E9CF"/>
+<ellipse cx="100" cy="146" rx="34" ry="28" fill="none" stroke="#D9C59C" stroke-width="2.4" stroke-dasharray="4 4"/>
+<path d="M 77 166 C 86 155 114 155 123 166 Z" fill="#8C6A48"/>
+<path d="M 100 162 C 99 150 100 141 104 133" stroke="#4E8838" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M 102 140 C 88 140 81 130 83 119 C 96 119 104 128 102 140 Z" fill="#7FB863"/>
+<path d="M 101 138 C 95 132 90 127 86 122" stroke="#B6E08F" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<path d="M 103 135 C 112 124 125 121 131 128 C 124 138 112 140 103 135 Z" fill="#5B9647"/>
+<path d="M 105 134 C 112 130 120 128 127 128" stroke="#8FC46E" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<ellipse cx="47" cy="203" rx="6" ry="4.5" fill="#6B4A2B" transform="rotate(-18 47 203)"/>
+<ellipse cx="45" cy="201.5" rx="2.4" ry="1.3" fill="#B08A62" transform="rotate(-18 45 201.5)"/>
+<ellipse cx="59" cy="207" rx="4.5" ry="3.6" fill="#7FB863"/>
+<ellipse cx="153" cy="204" rx="5.5" ry="4.2" fill="#6B4A2B" transform="rotate(14 153 204)"/>
+<ellipse cx="151.5" cy="202.6" rx="2.2" ry="1.2" fill="#B08A62" transform="rotate(14 151.5 202.6)"/>
+<ellipse cx="164" cy="208" rx="4" ry="3.2" fill="#8C6A48"/>
+<ellipse cx="141" cy="209" rx="3.6" ry="2.8" fill="#5B9647"/>
+</svg>

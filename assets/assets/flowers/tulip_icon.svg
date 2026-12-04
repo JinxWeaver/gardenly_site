@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><linearGradient id="tulipSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6A865"/><stop offset="1" stop-color="#E07B39"/></linearGradient><linearGradient id="tulipFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9BD7A"/><stop offset="1" stop-color="#E8873F"/></linearGradient></defs>
+<g transform="translate(60 62) scale(1.05)">
+<g transform="translate(-200 -104)">
+<path d="M 176 122 C 170 94 180 72 200 62 C 220 72 230 94 224 122 Z" fill="#C9612A"/>
+<path d="M 200 142 C 176 142 165 122 167 98 C 169 84 176 74 184 68 C 188 92 195 116 200 142 Z" fill="url(#tulipSide)"/>
+<path d="M 200 142 C 224 142 235 122 233 98 C 231 84 224 74 216 68 C 212 92 205 116 200 142 Z" fill="url(#tulipSide)"/>
+<path d="M 200 144 C 182 134 179 100 200 70 C 221 100 218 134 200 144 Z" fill="url(#tulipFront)"/>
+<path d="M 200 136 Q 194 110 200 84" stroke="#FBD3A0" stroke-width="2" stroke-linecap="round" fill="none"/>
+</g>
+</g>
+</svg>

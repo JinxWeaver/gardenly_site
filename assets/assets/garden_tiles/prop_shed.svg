@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Garden shed: tapping it in the garden opens the shed. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <polygon points="90,172 171,212.5 119,238.5 38,198" fill="#2C4621" fill-opacity="0.25"/>
+  <!-- Gable end wall, in shade, of upright planks. -->
+  <polygon points="160,209 152,213 152,124.3 160,133" fill="#946742"/>
+  <polygon points="152,213 144,217 144,115.7 152,124.3" fill="#8C603D"/>
+  <polygon points="144,217 136,221 136,107 144,115.7" fill="#9B6E48"/>
+  <polygon points="136,221 128,225 128,123.7 136,107" fill="#946742"/>
+  <polygon points="128,225 120,229 120,140.3 128,123.7" fill="#8C603D"/>
+  <polygon points="120,229 112,233 112,157 120,140.3" fill="#9B6E48"/>
+  <path d="M 152 212 L 152 125.3" stroke="#5E3F27" stroke-width="1" stroke-opacity="0.55" stroke-linecap="butt"/>
+  <path d="M 144 216 L 144 116.7" stroke="#5E3F27" stroke-width="1" stroke-opacity="0.55" stroke-linecap="butt"/>
+  <path d="M 136 220 L 136 108" stroke="#5E3F27" stroke-width="1" stroke-opacity="0.55" stroke-linecap="butt"/>
+  <path d="M 128 224 L 128 124.7" stroke="#5E3F27" stroke-width="1" stroke-opacity="0.55" stroke-linecap="butt"/>
+  <path d="M 120 228 L 120 141.3" stroke="#5E3F27" stroke-width="1" stroke-opacity="0.55" stroke-linecap="butt"/>
+  <polygon points="160,133 136,107 112,157 112,164 136,114 160,140" fill="#2E1F13" fill-opacity="0.22"/>
+  <polygon points="160,209 156.5,210.8 156.5,134.8 160,133" fill="#C9B999"/>
+  <polygon points="115.5,231.2 112,233 112,157 115.5,155.2" fill="#C9B999"/>
+  <polygon points="160,209 112,233 112,229 160,205" fill="#5E3F27"/>
+  <!-- Round window up in the gable. -->
+  <polygon points="129.5,138.2 129.7,136.3 130.3,134.1 131.4,132 132.7,130 134.3,128.2 136.1,126.7 138,125.5 139.9,124.8 141.7,124.5 143.3,124.7 144.6,125.4 145.7,126.5 146.3,128 146.5,129.8 146.3,131.7 145.7,133.9 144.6,136 143.3,138 141.7,139.8 139.9,141.3 138,142.5 136.1,143.2 134.3,143.5 132.7,143.3 131.4,142.6 130.3,141.5 129.7,140" fill="#D9C9A6"/>
+  <polygon points="131.8,137.1 132,135.6 132.4,134.1 133.2,132.6 134.1,131.1 135.3,129.8 136.6,128.6 138,127.8 139.4,127.3 140.7,127.1 141.9,127.2 142.8,127.7 143.6,128.5 144,129.6 144.2,130.9 144,132.4 143.6,133.9 142.8,135.4 141.9,136.9 140.7,138.2 139.4,139.4 138,140.2 136.6,140.7 135.3,140.9 134.1,140.8 133.2,140.3 132.4,139.5 132,138.4" fill="#A9D4E0"/>
+  <path d="M 138 140.2 L 138 127.8" stroke="#D9C9A6" stroke-width="1.8" stroke-linecap="butt"/>
+  <path d="M 144.2 130.9 L 131.8 137.1" stroke="#D9C9A6" stroke-width="1.8" stroke-linecap="butt"/>
+  <path d="M 134.5 132.2 L 136.5 131.2" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round"/>
+  <!-- Long front wall, in the light, of upright planks. -->
+  <polygon points="40,197 48,201 48,125 40,121" fill="#B98A5C"/>
+  <polygon points="48,201 56,205 56,129 48,125" fill="#B3845A"/>
+  <polygon points="56,205 64,209 64,133 56,129" fill="#C09163"/>
+  <polygon points="64,209 72,213 72,137 64,133" fill="#B98A5C"/>
+  <polygon points="72,213 80,217 80,141 72,137" fill="#B3845A"/>
+  <polygon points="80,217 88,221 88,145 80,141" fill="#C09163"/>
+  <polygon points="88,221 96,225 96,149 88,145" fill="#B98A5C"/>
+  <polygon points="96,225 104,229 104,153 96,149" fill="#B3845A"/>
+  <polygon points="104,229 112,233 112,157 104,153" fill="#C09163"/>
+  <path d="M 48 200 L 48 126" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 56 204 L 56 130" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 64 208 L 64 134" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 72 212 L 72 138" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 80 216 L 80 142" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 88 220 L 88 146" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 96 224 L 96 150" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 104 228 L 104 154" stroke="#7A5236" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="40,197 43.5,198.8 43.5,122.8 40,121" fill="#EFE3CA"/>
+  <polygon points="108.5,231.2 112,233 112,157 108.5,155.2" fill="#EFE3CA"/>
+  <polygon points="40,197 112,233 112,229 40,193" fill="#7A5236"/>
+  <polygon points="40,142 112,178 112,157 40,121" fill="#2E1F13" fill-opacity="0.22"/>
+  <!-- Window, with a box of flowers under it. -->
+  <polygon points="46,169 66,179 66,157 46,147" fill="#F1E2C2"/>
+  <polygon points="48,168 64,176 64,158 48,150" fill="#A9D4E0"/>
+  <path d="M 56 172 L 56 154" stroke="#F1E2C2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M 48 159 L 64 167" stroke="#F1E2C2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M 50 154.5 L 52.5 155.8" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round"/>
+  <polygon points="45,169.5 67,180.5 62,183 40,172" fill="#6B4E33"/>
+  <polygon points="40,178 62,189 62,183 40,172" fill="#A8774C"/>
+  <polygon points="62,189 67,186.5 67,180.5 62,183" fill="#875C39"/>
+  <path d="M 40 172.5 L 62 183.5" stroke="#C9A274" stroke-width="1.2" stroke-linecap="butt"/>
+  <circle cx="45" cy="168.5" r="3.6" fill="#6BAA3E"/>
+  <circle cx="51.5" cy="172.8" r="3.6" fill="#7AB547"/>
+  <circle cx="60" cy="176" r="3.6" fill="#6BAA3E"/>
+  <circle cx="49" cy="167.5" r="2.6" fill="#E8798F"/>
+  <circle cx="56.5" cy="170.8" r="2.5" fill="#F2C14E"/>
+  <circle cx="61.5" cy="175.2" r="2.4" fill="#E8798F"/>
+  <circle cx="43" cy="167" r="2.2" fill="#FFF6EA"/>
+  <!-- Door, with a Z brace and a latch. -->
+  <polygon points="78,216 101,227.5 101,176.5 78,165" fill="#4E6E40"/>
+  <polygon points="79.5,216.8 84.5,219.2 84.5,169.8 79.5,167.2" fill="#7FA36A"/>
+  <polygon points="84.5,219.2 89.5,221.8 89.5,172.2 84.5,169.8" fill="#76995F"/>
+  <polygon points="89.5,221.8 94.5,224.2 94.5,174.8 89.5,172.2" fill="#82A66D"/>
+  <polygon points="94.5,224.2 99.5,226.8 99.5,177.2 94.5,174.8" fill="#76995F"/>
+  <path d="M 84.5 218.2 L 84.5 170.2" stroke="#5F8650" stroke-width="0.8" stroke-opacity="0.7" stroke-linecap="butt"/>
+  <path d="M 89.5 220.8 L 89.5 172.8" stroke="#5F8650" stroke-width="0.8" stroke-opacity="0.7" stroke-linecap="butt"/>
+  <path d="M 94.5 223.2 L 94.5 175.2" stroke="#5F8650" stroke-width="0.8" stroke-opacity="0.7" stroke-linecap="butt"/>
+  <polygon points="79.5,175.8 99.5,185.8 99.5,182.2 79.5,172.2" fill="#5F8650"/>
+  <polygon points="79.5,210.8 99.5,220.8 99.5,217.2 79.5,207.2" fill="#5F8650"/>
+  <path d="M 81 208.5 L 98 184.5" stroke="#5F8650" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="96" cy="200" r="2" fill="#E3C46A"/>
+  <!-- Roof: the far slope's underside and end show past the gable. -->
+  <polygon points="136,107 141,109.5 168,138.8 163,136.2" fill="#5A3E28"/>
+  <polygon points="141,105.5 168,134.8 168,138.8 141,109.5" fill="#7E3F2A"/>
+  <!-- Near slope, shingled, with its edges and the ridge cap. -->
+  <polygon points="59,64.5 141,105.5 114,161.8 32,120.8" fill="#C2694A"/>
+  <polygon points="59,64.5 72,71 66.6,82.2 53.6,75.7" fill="#C2694A"/>
+  <polygon points="72,71 85,77.5 79.6,88.7 66.6,82.2" fill="#B95F42"/>
+  <path d="M 71.2 72.7 L 66.6 82.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="85,77.5 98,84 92.6,95.2 79.6,88.7" fill="#CB7352"/>
+  <path d="M 84.2 79.2 L 79.6 88.7" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="98,84 111,90.5 105.6,101.7 92.6,95.2" fill="#C2694A"/>
+  <path d="M 97.2 85.7 L 92.6 95.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="111,90.5 124,97 118.6,108.2 105.6,101.7" fill="#B95F42"/>
+  <path d="M 110.2 92.2 L 105.6 101.7" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="124,97 137,103.5 131.6,114.7 118.6,108.2" fill="#CB7352"/>
+  <path d="M 123.2 98.7 L 118.6 108.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="137,103.5 141,105.5 135.6,116.7 131.6,114.7" fill="#C2694A"/>
+  <path d="M 136.2 105.2 L 131.6 114.7" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="53.6,75.7 60.1,79 54.7,90.2 48.2,87" fill="#CB7352"/>
+  <polygon points="60.1,79 73.1,85.5 67.7,96.8 54.7,90.2" fill="#C2694A"/>
+  <path d="M 59.3 80.7 L 54.7 90.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="73.1,85.5 86.1,92 80.7,103.2 67.7,96.8" fill="#B95F42"/>
+  <path d="M 72.3 87.2 L 67.7 96.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="86.1,92 99.1,98.5 93.7,109.8 80.7,103.2" fill="#CB7352"/>
+  <path d="M 85.3 93.7 L 80.7 103.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="99.1,98.5 112.1,105 106.7,116.2 93.7,109.8" fill="#C2694A"/>
+  <path d="M 98.3 100.2 L 93.7 109.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="112.1,105 125.1,111.5 119.7,122.8 106.7,116.2" fill="#B95F42"/>
+  <path d="M 111.3 106.7 L 106.7 116.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="125.1,111.5 135.6,116.7 130.2,128 119.7,122.8" fill="#CB7352"/>
+  <path d="M 124.3 113.2 L 119.7 122.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 53.6 75.7 L 135.6 116.7" stroke="#8E4530" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="butt"/>
+  <polygon points="48.2,87 61.2,93.5 55.8,104.8 42.8,98.2" fill="#B95F42"/>
+  <polygon points="61.2,93.5 74.2,100 68.8,111.2 55.8,104.8" fill="#CB7352"/>
+  <path d="M 60.4 95.2 L 55.8 104.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="74.2,100 87.2,106.5 81.8,117.8 68.8,111.2" fill="#C2694A"/>
+  <path d="M 73.4 101.7 L 68.8 111.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="87.2,106.5 100.2,113 94.8,124.2 81.8,117.8" fill="#B95F42"/>
+  <path d="M 86.4 108.2 L 81.8 117.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="100.2,113 113.2,119.5 107.8,130.8 94.8,124.2" fill="#CB7352"/>
+  <path d="M 99.4 114.7 L 94.8 124.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="113.2,119.5 126.2,126 120.8,137.2 107.8,130.8" fill="#C2694A"/>
+  <path d="M 112.4 121.2 L 107.8 130.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="126.2,126 130.2,128 124.8,139.2 120.8,137.2" fill="#B95F42"/>
+  <path d="M 125.4 127.7 L 120.8 137.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 48.2 87 L 130.2 128" stroke="#8E4530" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="butt"/>
+  <polygon points="42.8,98.2 49.3,101.5 43.9,112.8 37.4,109.5" fill="#C2694A"/>
+  <polygon points="49.3,101.5 62.3,108 56.9,119.3 43.9,112.8" fill="#B95F42"/>
+  <path d="M 48.5 103.2 L 43.9 112.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="62.3,108 75.3,114.5 69.9,125.8 56.9,119.3" fill="#CB7352"/>
+  <path d="M 61.5 109.7 L 56.9 119.3" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="75.3,114.5 88.3,121 82.9,132.2 69.9,125.8" fill="#C2694A"/>
+  <path d="M 74.5 116.2 L 69.9 125.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="88.3,121 101.3,127.5 95.9,138.8 82.9,132.2" fill="#B95F42"/>
+  <path d="M 87.5 122.7 L 82.9 132.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="101.3,127.5 114.3,134 108.9,145.2 95.9,138.8" fill="#CB7352"/>
+  <path d="M 100.5 129.2 L 95.9 138.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="114.3,134 124.8,139.2 119.4,150.5 108.9,145.2" fill="#C2694A"/>
+  <path d="M 113.5 135.7 L 108.9 145.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 42.8 98.2 L 124.8 139.2" stroke="#8E4530" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="butt"/>
+  <polygon points="37.4,109.5 50.4,116 45,127.2 32,120.8" fill="#CB7352"/>
+  <polygon points="50.4,116 63.4,122.5 58,133.8 45,127.2" fill="#C2694A"/>
+  <path d="M 49.6 117.7 L 45 127.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="63.4,122.5 76.4,129 71,140.2 58,133.8" fill="#B95F42"/>
+  <path d="M 62.6 124.2 L 58 133.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="76.4,129 89.4,135.5 84,146.8 71,140.2" fill="#CB7352"/>
+  <path d="M 75.6 130.7 L 71 140.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="89.4,135.5 102.4,142 97,153.2 84,146.8" fill="#C2694A"/>
+  <path d="M 88.6 137.2 L 84 146.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="102.4,142 115.4,148.5 110,159.8 97,153.2" fill="#B95F42"/>
+  <path d="M 101.6 143.7 L 97 153.2" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <polygon points="115.4,148.5 119.4,150.5 114,161.8 110,159.8" fill="#CB7352"/>
+  <path d="M 114.6 150.2 L 110 159.8" stroke="#8E4530" stroke-width="1" stroke-opacity="0.5" stroke-linecap="butt"/>
+  <path d="M 37.4 109.5 L 119.4 150.5" stroke="#8E4530" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="butt"/>
+  <polygon points="32,120.8 114,161.8 114,165.8 32,124.8" fill="#A65439"/>
+  <polygon points="141,105.5 114,161.8 114,165.8 141,109.5" fill="#8A4430"/>
+  <path d="M 32 120.8 L 114 161.8" stroke="#D98463" stroke-width="1.2" stroke-linecap="butt"/>
+  <polygon points="59,63 141,104 138.3,111.1 56.3,70.1" fill="#9E4F35"/>
+  <polygon points="141,104 138.3,111.1 143.4,104.8" fill="#7E3F2A"/>
+  <!-- A rake leaning on the gable end, and grass along the foot of the walls. -->
+  <path d="M 132 230 L 130 169" stroke="#8C6A48" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 137 164.5 L 123 173.5" stroke="#6E6A66" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 136 165.9 L 136 171.9" stroke="#6E6A66" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 132.5 168.2 L 132.5 174.2" stroke="#6E6A66" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 129 170.4 L 129 176.4" stroke="#6E6A66" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 125.5 172.7 L 125.5 178.7" stroke="#6E6A66" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 38 200.5 l 1.5 -5 M 41 200.5 l 0 -6.5 M 44 200.5 l -1.2 -4.8" stroke="#5A9142" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+  <path d="M 65.5 213.8 l 1.5 -5 M 68.5 213.8 l 0 -6.5 M 71.5 213.8 l -1.2 -4.8" stroke="#5A9142" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+  <path d="M 99 231 l 1.5 -5 M 102 231 l 0 -6.5 M 105 231 l -1.2 -4.8" stroke="#5A9142" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+  <path d="M 146 217.5 l 1.5 -5 M 149 217.5 l 0 -6.5 M 152 217.5 l -1.2 -4.8" stroke="#5A9142" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+  <path d="M 120 231.5 l 1.5 -5 M 123 231.5 l 0 -6.5 M 126 231.5 l -1.2 -4.8" stroke="#5A9142" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+</svg>

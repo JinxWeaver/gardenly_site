@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -8 212 170" width="212" height="170">
+  <!-- Pond, joined up-left, up-right, down-left, down-right; corners filled: up, right, down.
+       Painted over a lawn tile; shares its frame. -->
+  <!-- Pond: soil bank, water, the far bank's shadow on it -->
+  <path d="M 100 -2.5 L 50.6 22.2 L 49.4 22.8 L 7.2 43.9 L 8 44.3 L 8.6 44.8 L 9.2 45.3 L 9.6 45.8 L 9.9 46.4 L 10.1 46.9 L 10.2 47.5 L 10.1 48.1 L 9.9 48.6 L 9.6 49.2 L 9.2 49.7 L 8.6 50.2 L 8 50.7 L 7.2 51.1 L 49.4 72.2 L 49.4 72.2 L 100 97.5 L 149.4 72.8 L 150.6 72.2 L 200 47.5 L 149.4 22.2 L 149.4 22.2 Z" fill="#6B5A3E"/>
+  <path d="M 153.1 24.1 L 100 -2.4 L 48.2 23.5 L 47 24.1 L 4.3 45.4 L 5.7 45.8 L 7 46.3 L 8.1 46.9 L 9 47.6 L 9.7 48.4 L 10 49.2 L 10.2 50 L 10 50.8 L 9.7 51.6 L 9 52.4 L 8.1 53.1 L 7 53.7 L 5.7 54.2 L 4.3 54.6 L 48.2 76.5 L 48.2 76.5 L 100 102.4 L 151.8 76.5 L 152.5 76.2 L 153.1 75.9 L 204.9 50 L 153.1 24.1 Z" fill="#6B5A3E"/>
+  <path d="M 100 -3.5 L 47.1 22.9 L 46.9 23.1 L 45.9 23.5 L 5.9 43.6 L 7.9 44.1 L 9.7 44.8 L 11.2 45.7 L 12.5 46.7 L 13.4 47.7 L 14 48.9 L 14.1 50 L 14 51.1 L 13.4 52.3 L 12.5 53.3 L 11.2 54.3 L 9.7 55.2 L 7.9 55.9 L 5.9 56.4 L 45.9 76.5 L 100 103.5 L 152.9 77 L 154.1 76.5 L 207 50 L 152.9 22.9 Z" fill="#8BBFD1"/>
+  <path d="M 7.9 55.9 L 5.9 56.4 L 14.1 60.5 L 14 60.2 L 13.8 59.4 L 13.3 58.6 L 12.7 57.9 L 11.9 57.2 L 10.9 56.5 L 9.8 55.9 L 9.8 55.9 L 8.9 55.5 Z" fill="#73A6BA"/>
+  <path d="M 12.5 53.3 L 11.2 54.3 L 9.7 55.2 L 7.9 55.9 L 5.9 56.4 L 11.4 59.2 L 11.9 58.8 L 12.7 58.1 L 13.3 57.4 L 13.8 56.6 L 14 55.8 L 14.1 55 L 14 54.2 L 13.8 53.4 L 13.3 52.6 L 13.2 52.5 Z" fill="#5A8DA1"/>
+  <!-- Ripples -->
+  <path d="M 87 36 q 9 -3 18 0" stroke="#D9EEF4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M 120 46 q 8 -3 16 0" stroke="#D9EEF4" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-opacity=".8"/>
+</svg>

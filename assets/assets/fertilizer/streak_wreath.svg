@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- A streak milestone: a leafy wreath round a gold medal (the count is drawn over it), tied with a ribbon. -->
+<circle cx="100" cy="100" r="96" fill="#FFF4CC" fill-opacity=".55"/>
+<path d="M 122.9 170.4 L 142.4 160.6 L 158.3 145.6 L 169.1 126.5 L 173.8 105.2 L 172.1 83.4 L 164.1 63.0 L 150.5 45.9 L 132.4 33.5 L 111.6 26.9" stroke="#4E8838" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M 0 0 C 7.5 -8.0 18.7 -8.0 24.9 0 C 18.7 8.0 7.5 8.0 0 0 Z" fill="#5B9647" transform="translate(142.4 160.6) rotate(-67.0)"/>
+<path d="M 0 0 C 7.5 -8.0 18.7 -8.0 24.9 0 C 18.7 8.0 7.5 8.0 0 0 Z" fill="#6FA64F" transform="translate(142.4 160.6) rotate(9.0)"/>
+<path d="M 0 0 C 7.1 -7.6 17.9 -7.6 23.8 0 C 17.9 7.6 7.1 7.6 0 0 Z" fill="#6FA64F" transform="translate(158.3 145.6) rotate(-84.0)"/>
+<path d="M 0 0 C 7.1 -7.6 17.9 -7.6 23.8 0 C 17.9 7.6 7.1 7.6 0 0 Z" fill="#4E8838" transform="translate(158.3 145.6) rotate(-8.0)"/>
+<path d="M 0 0 C 6.8 -7.3 17.0 -7.3 22.7 0 C 17.0 7.3 6.8 7.3 0 0 Z" fill="#4E8838" transform="translate(169.1 126.5) rotate(-101.0)"/>
+<path d="M 0 0 C 6.8 -7.3 17.0 -7.3 22.7 0 C 17.0 7.3 6.8 7.3 0 0 Z" fill="#7FB863" transform="translate(169.1 126.5) rotate(-25.0)"/>
+<path d="M 0 0 C 6.5 -6.9 16.2 -6.9 21.6 0 C 16.2 6.9 6.5 6.9 0 0 Z" fill="#7FB863" transform="translate(173.8 105.2) rotate(-118.0)"/>
+<path d="M 0 0 C 6.5 -6.9 16.2 -6.9 21.6 0 C 16.2 6.9 6.5 6.9 0 0 Z" fill="#5B9647" transform="translate(173.8 105.2) rotate(-42.0)"/>
+<path d="M 0 0 C 6.1 -6.6 15.4 -6.6 20.5 0 C 15.4 6.6 6.1 6.6 0 0 Z" fill="#5B9647" transform="translate(172.1 83.4) rotate(-135.0)"/>
+<path d="M 0 0 C 6.1 -6.6 15.4 -6.6 20.5 0 C 15.4 6.6 6.1 6.6 0 0 Z" fill="#6FA64F" transform="translate(172.1 83.4) rotate(-59.0)"/>
+<path d="M 0 0 C 5.8 -6.2 14.5 -6.2 19.4 0 C 14.5 6.2 5.8 6.2 0 0 Z" fill="#6FA64F" transform="translate(164.1 63.0) rotate(-152.0)"/>
+<path d="M 0 0 C 5.8 -6.2 14.5 -6.2 19.4 0 C 14.5 6.2 5.8 6.2 0 0 Z" fill="#4E8838" transform="translate(164.1 63.0) rotate(-76.0)"/>
+<path d="M 0 0 C 5.5 -5.9 13.7 -5.9 18.3 0 C 13.7 5.9 5.5 5.9 0 0 Z" fill="#4E8838" transform="translate(150.5 45.9) rotate(-169.0)"/>
+<path d="M 0 0 C 5.5 -5.9 13.7 -5.9 18.3 0 C 13.7 5.9 5.5 5.9 0 0 Z" fill="#7FB863" transform="translate(150.5 45.9) rotate(-93.0)"/>
+<path d="M 0 0 C 5.2 -5.5 12.9 -5.5 17.2 0 C 12.9 5.5 5.2 5.5 0 0 Z" fill="#7FB863" transform="translate(132.4 33.5) rotate(-186.0)"/>
+<path d="M 0 0 C 5.2 -5.5 12.9 -5.5 17.2 0 C 12.9 5.5 5.2 5.5 0 0 Z" fill="#5B9647" transform="translate(132.4 33.5) rotate(-110.0)"/>
+<path d="M 0 0 C 4.8 -5.2 12.1 -5.2 16.1 0 C 12.1 5.2 4.8 5.2 0 0 Z" fill="#5B9647" transform="translate(111.6 26.9) rotate(-203.0)"/>
+<path d="M 0 0 C 4.8 -5.2 12.1 -5.2 16.1 0 C 12.1 5.2 4.8 5.2 0 0 Z" fill="#6FA64F" transform="translate(111.6 26.9) rotate(-127.0)"/>
+<path d="M 77.1 170.4 L 57.6 160.6 L 41.7 145.6 L 30.9 126.5 L 26.2 105.2 L 27.9 83.4 L 35.9 63.0 L 49.5 45.9 L 67.6 33.5 L 88.4 26.9" stroke="#4E8838" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M 0 0 C 7.5 -8.0 18.7 -8.0 24.9 0 C 18.7 8.0 7.5 8.0 0 0 Z" fill="#5B9647" transform="translate(57.6 160.6) rotate(171.0)"/>
+<path d="M 0 0 C 7.5 -8.0 18.7 -8.0 24.9 0 C 18.7 8.0 7.5 8.0 0 0 Z" fill="#6FA64F" transform="translate(57.6 160.6) rotate(247.0)"/>
+<path d="M 0 0 C 7.1 -7.6 17.9 -7.6 23.8 0 C 17.9 7.6 7.1 7.6 0 0 Z" fill="#6FA64F" transform="translate(41.7 145.6) rotate(188.0)"/>
+<path d="M 0 0 C 7.1 -7.6 17.9 -7.6 23.8 0 C 17.9 7.6 7.1 7.6 0 0 Z" fill="#4E8838" transform="translate(41.7 145.6) rotate(264.0)"/>
+<path d="M 0 0 C 6.8 -7.3 17.0 -7.3 22.7 0 C 17.0 7.3 6.8 7.3 0 0 Z" fill="#4E8838" transform="translate(30.9 126.5) rotate(205.0)"/>
+<path d="M 0 0 C 6.8 -7.3 17.0 -7.3 22.7 0 C 17.0 7.3 6.8 7.3 0 0 Z" fill="#7FB863" transform="translate(30.9 126.5) rotate(281.0)"/>
+<path d="M 0 0 C 6.5 -6.9 16.2 -6.9 21.6 0 C 16.2 6.9 6.5 6.9 0 0 Z" fill="#7FB863" transform="translate(26.2 105.2) rotate(222.0)"/>
+<path d="M 0 0 C 6.5 -6.9 16.2 -6.9 21.6 0 C 16.2 6.9 6.5 6.9 0 0 Z" fill="#5B9647" transform="translate(26.2 105.2) rotate(298.0)"/>
+<path d="M 0 0 C 6.1 -6.6 15.4 -6.6 20.5 0 C 15.4 6.6 6.1 6.6 0 0 Z" fill="#5B9647" transform="translate(27.9 83.4) rotate(239.0)"/>
+<path d="M 0 0 C 6.1 -6.6 15.4 -6.6 20.5 0 C 15.4 6.6 6.1 6.6 0 0 Z" fill="#6FA64F" transform="translate(27.9 83.4) rotate(315.0)"/>
+<path d="M 0 0 C 5.8 -6.2 14.5 -6.2 19.4 0 C 14.5 6.2 5.8 6.2 0 0 Z" fill="#6FA64F" transform="translate(35.9 63.0) rotate(256.0)"/>
+<path d="M 0 0 C 5.8 -6.2 14.5 -6.2 19.4 0 C 14.5 6.2 5.8 6.2 0 0 Z" fill="#4E8838" transform="translate(35.9 63.0) rotate(332.0)"/>
+<path d="M 0 0 C 5.5 -5.9 13.7 -5.9 18.3 0 C 13.7 5.9 5.5 5.9 0 0 Z" fill="#4E8838" transform="translate(49.5 45.9) rotate(273.0)"/>
+<path d="M 0 0 C 5.5 -5.9 13.7 -5.9 18.3 0 C 13.7 5.9 5.5 5.9 0 0 Z" fill="#7FB863" transform="translate(49.5 45.9) rotate(349.0)"/>
+<path d="M 0 0 C 5.2 -5.5 12.9 -5.5 17.2 0 C 12.9 5.5 5.2 5.5 0 0 Z" fill="#7FB863" transform="translate(67.6 33.5) rotate(290.0)"/>
+<path d="M 0 0 C 5.2 -5.5 12.9 -5.5 17.2 0 C 12.9 5.5 5.2 5.5 0 0 Z" fill="#5B9647" transform="translate(67.6 33.5) rotate(366.0)"/>
+<path d="M 0 0 C 4.8 -5.2 12.1 -5.2 16.1 0 C 12.1 5.2 4.8 5.2 0 0 Z" fill="#5B9647" transform="translate(88.4 26.9) rotate(307.0)"/>
+<path d="M 0 0 C 4.8 -5.2 12.1 -5.2 16.1 0 C 12.1 5.2 4.8 5.2 0 0 Z" fill="#6FA64F" transform="translate(88.4 26.9) rotate(383.0)"/>
+<circle cx="100" cy="98" r="50" fill="#E8B33A"/>
+<circle cx="100" cy="98" r="44" fill="#FFD45C"/>
+<path d="M 64 86 C 70 68 86 58 104 58" stroke="#FFF1B8" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="100" cy="98" r="44" fill="none" stroke="#F2C24E" stroke-width="3" stroke-dasharray="3 6"/>
+<path d="M 92 168 L 78 196 L 88 192 L 94 200 L 104 172 Z" fill="#C42C4A"/>
+<path d="M 108 168 L 122 196 L 112 192 L 106 200 L 96 172 Z" fill="#E93659"/>
+<path d="M 86 166 C 92 160 108 160 114 166 C 108 174 92 174 86 166 Z" fill="#E93659"/>
+<circle cx="100" cy="167" r="5" fill="#C42C4A"/>
+</svg>

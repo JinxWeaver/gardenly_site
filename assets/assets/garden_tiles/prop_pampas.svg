@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Ornamental pampas grass. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <ellipse cx="102" cy="210" rx="36" ry="12" fill="#2C4621" fill-opacity=".28"/>
+  <path d="M 88.5 210 Q 74.7 175.9 54 148" stroke="#6E9A4E" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <path d="M 92.5 210 Q 83.5 161.6 70 122" stroke="#5E8A42" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 96.5 210 Q 92.3 152.8 86 106" stroke="#7AA85A" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 110.0 210 Q 122.0 171.5 140 140" stroke="#5E8A42" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <path d="M 106.0 210 Q 113.2 157.2 124 114" stroke="#6E9A4E" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 102.0 210 Q 104.4 149.5 108 100" stroke="#4E7A38" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 87.0 210 Q 71.4 185.8 48 166" stroke="#4E7A38" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 113.0 210 Q 128.6 182.5 152 160" stroke="#7AA85A" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 100 206 Q 96.8 140 82 104" stroke="#B8A57A" stroke-width="1.8" fill="none"/>
+  <ellipse cx="82" cy="86" rx="8" ry="22" fill="#EDE3CB" transform="rotate(-8 82 86)"/>
+  <ellipse cx="80" cy="82" rx="4" ry="15" fill="#FBF6EA" transform="rotate(-8 82 86)"/>
+  <path d="M 100 206 Q 100.8 122 104 86" stroke="#B8A57A" stroke-width="1.8" fill="none"/>
+  <ellipse cx="104" cy="68" rx="8" ry="22" fill="#EDE3CB" transform="rotate(2 104 68)"/>
+  <ellipse cx="102" cy="64" rx="4" ry="15" fill="#FBF6EA" transform="rotate(2 104 68)"/>
+  <path d="M 100 206 Q 103.6 144 124 108" stroke="#B8A57A" stroke-width="1.8" fill="none"/>
+  <ellipse cx="124" cy="90" rx="8" ry="22" fill="#EDE3CB" transform="rotate(9 124 90)"/>
+  <ellipse cx="122" cy="86" rx="4" ry="15" fill="#FBF6EA" transform="rotate(9 124 90)"/>
+</svg>

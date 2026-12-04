@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E9A70"/><stop offset="1" stop-color="#55704A"/></linearGradient></defs>
+<g transform="translate(60 60) scale(1.05)">
+<ellipse cx="0" cy="14" rx="11" ry="9" fill="#7A9670"/>
+<path d="M -8 10 Q 0 14 8 10 M -9 16 Q 0 20 9 16" stroke="#5E7D52" stroke-width="1" fill="none"/>
+<g fill="#3D63B0"><path d="M 0 0 L -9 -32 L -5 -37 L -2 -32 L 1 -38 L 4 -32 L 8 -36 L 9 -30 Z" transform="rotate(18)"/>
+<path d="M 0 0 L -9 -32 L -5 -37 L -2 -32 L 1 -38 L 4 -32 L 8 -36 L 9 -30 Z" transform="rotate(90)"/>
+<path d="M 0 0 L -9 -32 L -5 -37 L -2 -32 L 1 -38 L 4 -32 L 8 -36 L 9 -30 Z" transform="rotate(162)"/>
+<path d="M 0 0 L -9 -32 L -5 -37 L -2 -32 L 1 -38 L 4 -32 L 8 -36 L 9 -30 Z" transform="rotate(234)"/>
+<path d="M 0 0 L -9 -32 L -5 -37 L -2 -32 L 1 -38 L 4 -32 L 8 -36 L 9 -30 Z" transform="rotate(306)"/></g>
+<g fill="#4A78C8"><path d="M 0 0 L -10 -36 L -6 -42 L -2 -36 L 1 -43 L 4 -36 L 9 -41 L 10 -34 Z" transform="rotate(54)"/>
+<path d="M 0 0 L -10 -36 L -6 -42 L -2 -36 L 1 -43 L 4 -36 L 9 -41 L 10 -34 Z" transform="rotate(126)"/>
+<path d="M 0 0 L -10 -36 L -6 -42 L -2 -36 L 1 -43 L 4 -36 L 9 -41 L 10 -34 Z" transform="rotate(198)"/>
+<path d="M 0 0 L -10 -36 L -6 -42 L -2 -36 L 1 -43 L 4 -36 L 9 -41 L 10 -34 Z" transform="rotate(270)"/>
+<path d="M 0 0 L -10 -36 L -6 -42 L -2 -36 L 1 -43 L 4 -36 L 9 -41 L 10 -34 Z" transform="rotate(342)"/></g>
+<g fill="#5B86D2"><path d="M 0 0 L -10 -33 L -6 -38 L -2 -33 L 1 -39 L 4 -33 L 9 -37 L 10 -31 Z" transform="rotate(90)"/>
+<path d="M 0 0 L -10 -33 L -6 -38 L -2 -33 L 1 -39 L 4 -33 L 9 -37 L 10 -31 Z" transform="rotate(162)"/>
+<path d="M 0 0 L -10 -33 L -6 -38 L -2 -33 L 1 -39 L 4 -33 L 9 -37 L 10 -31 Z" transform="rotate(234)"/>
+<path d="M 0 0 L -10 -33 L -6 -38 L -2 -33 L 1 -39 L 4 -33 L 9 -37 L 10 -31 Z" transform="rotate(306)"/>
+<path d="M 0 0 L -10 -33 L -6 -38 L -2 -33 L 1 -39 L 4 -33 L 9 -37 L 10 -31 Z" transform="rotate(378)"/></g>
+<circle r="13" fill="#5B5AA6"/>
+<circle r="8" fill="#3E3A7A"/>
+<g fill="#8E8AD0"><circle cx="-4" cy="-4" r="1.5"/><circle cx="4" cy="-3" r="1.5"/><circle cx="0" cy="4" r="1.5"/></g>
+</g>
+</svg>

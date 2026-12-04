@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -8 212 170" width="212" height="170">
+  <!-- Gravel path, joined up-right, down-left.
+       Painted over a lawn tile; shares its frame. -->
+  <!-- Gravel path, a touch raised -->
+  <path d="M 84.6 44.2 L 83.4 44.8 L 30.5 71.2 L 45.9 79 L 45.9 79 L 62.5 87.2 L 115.4 60.8 L 116.6 60.2 L 169.5 33.8 L 152.9 25.4 L 152.9 25.5 L 137.5 17.8 Z" fill="#A99D85"/>
+  <path d="M 84.6 41.7 L 83.4 42.3 L 30.5 68.8 L 45.9 76.5 L 45.9 76.5 L 62.5 84.8 L 115.4 58.3 L 116.6 57.7 L 169.5 31.2 L 152.9 22.9 L 152.9 23 L 137.5 15.2 Z" fill="#D9D2C2"/>
+  <ellipse cx="87.4" cy="60.3" rx="2.1" ry="1" fill="#A79A80"/>
+  <ellipse cx="45.7" cy="67.9" rx="2" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="114.2" cy="54.3" rx="2.1" ry="1" fill="#BEB49E"/>
+  <ellipse cx="101.8" cy="62.1" rx="1.9" ry="1" fill="#A79A80"/>
+  <ellipse cx="49.9" cy="61.7" rx="1.9" ry="1" fill="#BEB49E"/>
+  <ellipse cx="84.6" cy="67.9" rx="2.3" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="110.5" cy="42.2" rx="1.6" ry="1" fill="#BEB49E"/>
+  <ellipse cx="97.5" cy="45.9" rx="1.4" ry="1" fill="#BEB49E"/>
+  <ellipse cx="118.6" cy="28.2" rx="2.2" ry="1" fill="#A79A80"/>
+  <ellipse cx="120.4" cy="41" rx="1.8" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="74.5" cy="67.1" rx="1.5" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="100.9" cy="50.3" rx="1.8" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="57.5" cy="68.2" rx="1.8" ry="1" fill="#A79A80"/>
+  <ellipse cx="50.2" cy="68.9" rx="2.3" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="150.1" cy="37.5" rx="1.6" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="107.4" cy="40.5" rx="1.9" ry="1" fill="#A79A80"/>
+  <ellipse cx="144.5" cy="31.5" rx="1.5" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="72.8" cy="76.6" rx="2.1" ry="1" fill="#BEB49E"/>
+  <ellipse cx="61.1" cy="60.7" rx="1.6" ry="1" fill="#A79A80"/>
+  <ellipse cx="132.6" cy="28.9" rx="2.2" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="64.2" cy="66.2" rx="1.5" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="149.2" cy="33.7" rx="2.2" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="128.3" cy="47.8" rx="1.9" ry="1" fill="#E7E1D4"/>
+  <ellipse cx="125.8" cy="34" rx="1.7" ry="1" fill="#BEB49E"/>
+  <ellipse cx="94.9" cy="58.1" rx="1.9" ry="1" fill="#BEB49E"/>
+  <ellipse cx="59.3" cy="68" rx="1.7" ry="1" fill="#A79A80"/>
+</svg>

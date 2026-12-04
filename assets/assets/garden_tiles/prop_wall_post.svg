@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Brick wall: the pillar at an end, corner or junction. Stands on a garden tile: ground contact (tile centre) is at (100,210). -->
+  <polygon points="100,201.5 123,213 100,224.5 77,213" fill="#2C4621" fill-opacity="0.25"/>
+  <polygon points="83,210 100,218.5 100,155.5 83,147" fill="#B9603F"/>
+  <polygon points="83,210 91.5,214.2 91.5,207.2 83,203" fill="#AC5638"/>
+  <polygon points="91.5,214.2 100,218.5 100,211.5 91.5,207.2" fill="#C46B49"/>
+  <polygon points="83,203 86.5,204.8 86.5,197.8 83,196" fill="#BE6644"/>
+  <polygon points="91.5,200.2 100,204.5 100,197.5 91.5,193.2" fill="#AC5638"/>
+  <polygon points="86.5,190.8 96.5,195.8 96.5,188.8 86.5,183.8" fill="#C46B49"/>
+  <polygon points="91.5,186.2 100,190.5 100,183.5 91.5,179.2" fill="#BE6644"/>
+  <polygon points="83,175 86.5,176.8 86.5,169.8 83,168" fill="#BE6644"/>
+  <polygon points="96.5,181.8 100,183.5 100,176.5 96.5,174.8" fill="#C46B49"/>
+  <polygon points="91.5,172.2 100,176.5 100,169.5 91.5,165.2" fill="#BE6644"/>
+  <polygon points="96.5,167.8 100,169.5 100,162.5 96.5,160.8" fill="#C46B49"/>
+  <polygon points="91.5,158.2 100,162.5 100,155.5 91.5,151.2" fill="#BE6644"/>
+  <path d="M 91.5 214.2 L 91.5 207.2" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 86.5 204.8 L 86.5 197.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 96.5 209.8 L 96.5 202.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 203 L 100 211.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 91.5 200.2 L 91.5 193.2" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 196 L 100 204.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 86.5 190.8 L 86.5 183.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 96.5 195.8 L 96.5 188.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 189 L 100 197.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 91.5 186.2 L 91.5 179.2" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 182 L 100 190.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 86.5 176.8 L 86.5 169.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 96.5 181.8 L 96.5 174.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 175 L 100 183.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 91.5 172.2 L 91.5 165.2" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 168 L 100 176.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 86.5 162.8 L 86.5 155.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 96.5 167.8 L 96.5 160.8" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 161 L 100 169.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 91.5 158.2 L 91.5 151.2" stroke="#E8D3BC" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 83 154 L 100 162.5" stroke="#E8D3BC" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <polygon points="117,210 100,218.5 100,155.5 117,147" fill="#91472E"/>
+  <polygon points="108.5,214.2 100,218.5 100,211.5 108.5,207.2" fill="#9B4F34"/>
+  <polygon points="113.5,204.8 103.5,209.8 103.5,202.8 113.5,197.8" fill="#9B4F34"/>
+  <polygon points="103.5,209.8 100,211.5 100,204.5 103.5,202.8" fill="#86402A"/>
+  <polygon points="117,196 108.5,200.2 108.5,193.2 117,189" fill="#96492F"/>
+  <polygon points="108.5,200.2 100,204.5 100,197.5 108.5,193.2" fill="#9B4F34"/>
+  <polygon points="113.5,190.8 103.5,195.8 103.5,188.8 113.5,183.8" fill="#86402A"/>
+  <polygon points="103.5,195.8 100,197.5 100,190.5 103.5,188.8" fill="#9B4F34"/>
+  <polygon points="108.5,186.2 100,190.5 100,183.5 108.5,179.2" fill="#9B4F34"/>
+  <polygon points="117,175 113.5,176.8 113.5,169.8 117,168" fill="#86402A"/>
+  <polygon points="108.5,172.2 100,176.5 100,169.5 108.5,165.2" fill="#9B4F34"/>
+  <polygon points="117,161 113.5,162.8 113.5,155.8 117,154" fill="#96492F"/>
+  <polygon points="113.5,162.8 103.5,167.8 103.5,160.8 113.5,155.8" fill="#96492F"/>
+  <polygon points="103.5,167.8 100,169.5 100,162.5 103.5,160.8" fill="#86402A"/>
+  <polygon points="117,154 108.5,158.2 108.5,151.2 117,147" fill="#96492F"/>
+  <polygon points="108.5,158.2 100,162.5 100,155.5 108.5,151.2" fill="#96492F"/>
+  <path d="M 108.5 214.2 L 108.5 207.2" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 113.5 204.8 L 113.5 197.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 103.5 209.8 L 103.5 202.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 203 L 100 211.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 108.5 200.2 L 108.5 193.2" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 196 L 100 204.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 113.5 190.8 L 113.5 183.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 103.5 195.8 L 103.5 188.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 189 L 100 197.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 108.5 186.2 L 108.5 179.2" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 182 L 100 190.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 113.5 176.8 L 113.5 169.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 103.5 181.8 L 103.5 174.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 175 L 100 183.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 108.5 172.2 L 108.5 165.2" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 168 L 100 176.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 113.5 162.8 L 113.5 155.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 103.5 167.8 L 103.5 160.8" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 161 L 100 169.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 108.5 158.2 L 108.5 151.2" stroke="#C7A58E" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M 117 154 L 100 162.5" stroke="#C7A58E" stroke-width="1.1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <polygon points="80.2,147 100,156.9 100,150.9 80.2,141" fill="#D3CCBE"/>
+  <polygon points="119.8,147 100,156.9 100,150.9 119.8,141" fill="#A79F90"/>
+  <polygon points="100,131.1 119.8,141 100,150.9 80.2,141" fill="#E6E0D3"/>
+  <polygon points="89,141 100,146.5 100,142.5 89,137" fill="#D3CCBE"/>
+  <polygon points="111,141 100,146.5 100,142.5 111,137" fill="#A79F90"/>
+  <polygon points="100,131.5 111,137 100,142.5 89,137" fill="#E6E0D3"/>
+</svg>

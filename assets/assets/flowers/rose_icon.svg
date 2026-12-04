@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><linearGradient id="roseOuter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C93A52"/><stop offset="1" stop-color="#8E1F33"/></linearGradient><linearGradient id="roseFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9566B"/><stop offset="1" stop-color="#A3283E"/></linearGradient></defs>
+<g transform="translate(60 56) scale(1.05)">
+<g transform="translate(-200 -104)">
+<path d="M 200 142 C 190 140 182 134 178 126 C 188 128 196 132 200 138 Z" fill="#4B6E40"/>
+<path d="M 200 142 C 210 140 218 134 222 126 C 212 128 204 132 200 138 Z" fill="#4B6E40"/>
+<path d="M 200 126 C 168 130 152 108 162 86 C 172 70 192 72 200 88 Z" fill="url(#roseOuter)"/>
+<path d="M 200 126 C 232 130 248 108 238 86 C 228 70 208 72 200 88 Z" fill="url(#roseOuter)"/>
+<ellipse cx="200" cy="92" rx="27" ry="16" fill="#7A1A2C"/>
+<path d="M 177 94 C 180 76 220 76 223 94 C 214 86 186 86 177 94 Z" fill="#C93A52"/>
+<path d="M 200 82 C 214 82 218 96 205 99 C 195 101 190 92 198 89" stroke="#6A1424" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M 186 96 C 188 104 210 106 216 98" stroke="#6A1424" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M 164 98 C 160 132 240 132 236 98 C 228 116 214 122 200 122 C 186 122 172 116 164 98 Z" fill="url(#roseFront)"/>
+<path d="M 174 106 C 176 140 224 140 226 106 C 216 124 184 124 174 106 Z" fill="url(#roseOuter)"/>
+<path d="M 182 118 Q 200 128 218 118" stroke="#E87A8C" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+</g>
+</g>
+</svg>

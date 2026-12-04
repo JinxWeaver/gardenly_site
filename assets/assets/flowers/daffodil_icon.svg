@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs><linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8A4F"/><stop offset="1" stop-color="#3D5B34"/></linearGradient><radialGradient id="daffodilCup" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D9801A"/><stop offset="1" stop-color="#F2A43A"/></radialGradient></defs>
+<g transform="translate(60 60) scale(1.0)">
+<path d="M -1 34 C -6 28 -6 20 -2 14 C 2 20 4 28 1 34 Z" fill="#C9B98A"/>
+<g fill="#F2C93E"><path d="M 0 0 C -15 -16 -12 -40 0 -48 C 12 -40 15 -16 0 0 Z" transform="rotate(30)"/>
+<path d="M 0 0 C -15 -16 -12 -40 0 -48 C 12 -40 15 -16 0 0 Z" transform="rotate(90)"/>
+<path d="M 0 0 C -15 -16 -12 -40 0 -48 C 12 -40 15 -16 0 0 Z" transform="rotate(150)"/>
+<path d="M 0 0 C -15 -16 -12 -40 0 -48 C 12 -40 15 -16 0 0 Z" transform="rotate(210)"/>
+<path d="M 0 0 C -15 -16 -12 -40 0 -48 C 12 -40 15 -16 0 0 Z" transform="rotate(270)"/>
+<path d="M 0 0 C -15 -16 -12 -40 0 -48 C 12 -40 15 -16 0 0 Z" transform="rotate(330)"/></g>
+<g fill="#F8DC6A"><path d="M 0 -6 C -6 -18 -4 -34 0 -40 C 4 -34 6 -18 0 -6 Z" transform="rotate(30)"/>
+<path d="M 0 -6 C -6 -18 -4 -34 0 -40 C 4 -34 6 -18 0 -6 Z" transform="rotate(90)"/>
+<path d="M 0 -6 C -6 -18 -4 -34 0 -40 C 4 -34 6 -18 0 -6 Z" transform="rotate(150)"/>
+<path d="M 0 -6 C -6 -18 -4 -34 0 -40 C 4 -34 6 -18 0 -6 Z" transform="rotate(210)"/>
+<path d="M 0 -6 C -6 -18 -4 -34 0 -40 C 4 -34 6 -18 0 -6 Z" transform="rotate(270)"/>
+<path d="M 0 -6 C -6 -18 -4 -34 0 -40 C 4 -34 6 -18 0 -6 Z" transform="rotate(330)"/></g>
+<circle r="19" fill="#E8902A"/>
+<path d="M -19 0 Q -16 -6 -11 -4 Q -9 -12 -3 -9 Q 1 -15 6 -9 Q 12 -12 13 -4 Q 19 -5 19 1 Q 22 8 14 10 Q 13 18 5 15 Q 0 21 -5 15 Q -13 18 -14 10 Q -21 8 -19 0 Z" fill="#F0A43A"/>
+<circle cx="0" cy="1" r="11" fill="url(#daffodilCup)"/>
+<circle cx="0" cy="1" r="3" fill="#E8C24A"/>
+</g>
+</svg>
